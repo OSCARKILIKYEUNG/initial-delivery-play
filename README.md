@@ -6,13 +6,15 @@ Drive a loaded van down the 7.72 km Mount Haruna route to Ikaho. Keep all 20 par
 
 ## Controls
 
-- Choose **Light assist** or **Manual** on the start or pause screen. Light assist helps follow the bend. Manual leaves the direction entirely to you. Both modes cruise at about 112 km/h on straights and slow for tight turns. Your choice is saved locally.
-- To hold a drift, start **Practice four hairpins**. Push about 80% of the way to the right as the first hairpin tightens. Ease back to 50–60% and hold through the apex. Unwind as the road straightens.
-- On a phone, use portrait mode. Start a drag in the lower 40% of the screen. Slide sideways to steer, push farther to drift, push up to accelerate and pull down to brake.
+- Light steering assist helps follow the road. The van starts at 112 km/h. You control when to slow down. When the control returns to centre, the van holds your chosen speed through bends. Impacts still cost speed.
+- Drag in the lower 40% of the screen to steer. Push farther sideways to start drifting, then ease back to hold the slide. Drag diagonally to adjust speed at the same time.
+- The right slider mirrors your input. You can also drag it with a second thumb. **GAS** adds power, **COAST** eases off and **BRAKE** slows the van progressively. Read the percentage below the speedometer or on the handle.
+- Try **Practice four hairpins** from Course map. With about 90 m left before turn 17, ease into 20% brake. Release at 60 km/h. As the right turn tightens, push about 80% to the right, hold 50–60% through the apex and unwind on exit.
+- A large, steady drift can keep all 20 parcels safe. Abrupt changes of direction or pedal pressure shake the load. Hold a steady line on amber. A continuous 0.45 s in red costs one parcel. A severe, sustained overload can tear the straps. Guardrail impacts can damage the cargo directly.
 - On a keyboard, use the arrow keys or WASD. Hold Shift for fine steering. Esc pauses the game.
 - Open **Course map** to practice four consecutive hairpins or **Watch run** to see a demonstration.
 
-## Web release 0.4.0
+## Web release 0.5.0
 
 GitHub Pages serves the complete game directly from this repository. The HTML includes the WebGL 2 renderer, van, course, fonts and controls. No sign-in is needed. Personal bests are stored locally for this site and browser.
 
