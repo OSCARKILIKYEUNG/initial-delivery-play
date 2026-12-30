@@ -1,23 +1,23 @@
 # Initial Delivery
 
-[Play Initial Delivery on GitHub Pages](https://oscarkilikyeung.github.io/initial-delivery-play/?v=0.12.0)
+[Play Initial Delivery on GitHub Pages](https://oscarkilikyeung.github.io/initial-delivery-play/?v=0.13.0)
 
 Drive a loaded van down the 7.72 km Mount Haruna route to Ikaho. Keep all 20 parcels intact and try to improve your time. There is no time limit.
 
-## Controls
+## Play Auto Drift
 
-- **Hold for power.** Press on the road to accelerate and lift to coast. Start at 112 km/h with a range of 26–165 km/h. The course never applies the brakes for you.
-- **Drag sideways to steer.** Small corrections keep the power on. Slide farther to coast lightly and drift. Push diagonally up to add power. You carry more speed on lift-off. Ease the steering back to catch a deep slide. Light assist leaves the line to you.
-- **Use BRAKE at the lower left.** The speed and pedal readouts sit directly above BRAKE. Cargo integrity and time sit side by side at the top. The result screen shows the final parcel count. Tap for about 20% braking or hold for 0.78 seconds to reach full force. Release to stop braking. Slide sideways from BRAKE to steer with one finger, or keep steering on the road and brake with a second finger. Downward swipes and sliding across the button from the road have no braking effect.
-- **Watch the roof.** A sharp turn, rapid reversals and abrupt changes in acceleration can lift a parcel onto the rim. Smooth drifts can stay safe at full lock. A yellow outline and marker follow the loose parcel. They turn red on the rim and mint as you bring the parcel back.
-- **Catch the cargo.** At EASE BACK, keep your thumb down. Unwind toward the centre or countersteer gently. The red cue gives you one last chance while the parcel is on the rim. Hold the correction through SAVING. SAVED! confirms the catch. A second flick or heavy braking can throw the parcel off. Each loss costs 5% integrity. The results count controlled catches separately. Prolonged overload can break the straps.
-- **Recover from a rail hit.** Keep your steering thumb pressed and steer clear to regain speed. A continuous scrape still creates drag, but the impact happens once. Braking and lifting always override power.
-- **Perfect Drift** requires a clean corner, at least 26° of slide at 56 km/h or faster for 0.45 seconds, and a load below orange throughout the corner. The badge is independent of the delivery score.
-- On a keyboard, steer with Left/Right or A/D. Hold Up, W or Space to accelerate. Hold Down or S to brake. Shift gives finer control and Esc pauses.
+- **Four Hairpins** starts a 552 m practice run from turn 17 through turn 14. **Watch line** shows one way through those bends. Choose **Full course → Full Run** to drive the 7.72 km descent.
+- **You steer. The van handles speed.** It slows for bends and pulls away on exit. Choose your own line by dragging left or right anywhere on the road. Vertical movement has no effect on speed. Release to unwind the steering.
+- **Hold a drift.** Sweep deeper to swing out the tail. Ease back toward half-lock and adjust your line through the bend. The lower left shows your speed and drift angle. The top shows cargo integrity, load and time.
+- **Watch the loose parcel.** A sudden steering reversal can lift a parcel. The outline turns from yellow to red when it reaches the rim. At EASE BACK, ease toward half-lock or countersteer gently. Mint means the parcel is settling. SAVED! confirms the catch. Each lost parcel costs five percentage points of integrity.
+- **Keep clear of the rails.** Impacts slow the van and can shake cargo loose. Steer away to regain speed. Smooth, sustained drifts can keep the whole load intact.
+- **Perfect Drift** requires a clean corner, at least 26° of slide at 56 km/h or faster for 0.45 seconds and a load below orange throughout. It does not change the score.
+- On a keyboard, steer with Left/Right or A/D. Hold Shift for finer steering. Esc pauses.
+
 - Use the speaker button to mute or restore the effects. Six effects made with ChatGPT Sound cover the engine, tire scrub, cargo sway, a guardrail hit, a falling parcel and a drift reward. The sound and chase camera respond to speed and tire slip. Reduce motion in How to drive to disable the speed streaks. All sounds are embedded in the page.
-- Follow the numbered turns and yellow arrows. Open **Course map** to practice or watch four consecutive hairpins. **Watch run** demonstrates the full course.
+- Only full runs save personal bests. Auto Drift keeps a separate local record from the earlier manual-speed game.
 
-## Web release 0.12.0
+## Web release 0.13.0
 
 GitHub Pages serves the complete game directly from this repository. The HTML includes the WebGL 2 renderer, van, course, fonts and controls. No sign-in is needed. Personal bests are stored locally for this site and browser.
 
