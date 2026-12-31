@@ -1,6 +1,6 @@
 # Initial Delivery
 
-[Play Initial Delivery on GitHub Pages](https://oscarkilikyeung.github.io/initial-delivery-play/?v=vs02-99b7f8d)
+[Play Initial Delivery on GitHub Pages](https://oscarkilikyeung.github.io/initial-delivery-play/?v=vs03-4e57a03)
 
 Race a loaded van down the 7.72 km Mount Haruna road to Ikaho. For touch controls, hold your phone upright and open the game in a browser with WebGL 2.
 
@@ -8,11 +8,14 @@ Race a loaded van down the 7.72 km Mount Haruna road to Ikaho. For touch control
 
 - **VS CPU** is selected on launch. Tap **START** to race the blue van. Both vans carry 20 parcels. Cross the line first with at least one parcel to win. Lose the last box and you're out.
 - **SOLO** lets you chase your personal best and aim for a perfect delivery. There is no time limit.
-- **HOW TO PLAY** opens the race rules in VS CPU. Select **DRIVING LESSONS** for looping steering, drifting and cargo recovery demonstrations. In Solo, the lessons open directly.
+- **HOW TO PLAY** opens the VS rules and animated strike and block tips in VS CPU. Select **DRIVING LESSONS** for looping steering, drifting and cargo recovery demonstrations. In Solo, the lessons open directly.
 
 ## Race the blue van
 
-Light brushes leave room to fight for the inside line. A well-timed side hit can knock a sliding parcel loose. Dropping a parcel briefly slows the van. A rear-end hit never gives the van in front a boost.
+- **Strike** from just behind. When your front corner is level with the other van’s rear wheel, flick sideways into it and ease back. A clean hit can knock off a box. A sliding load is easier to dislodge. Rubbing the same spot cannot keep knocking off boxes. Straight rear hits cost you speed and never boost the leader.
+- **Block** when you are about half a van ahead. Steer across the passing line as the other van draws alongside, then unwind. Hold it too long and you lose speed.
+- **Brake block** in Manual. Tap BRAKE on contact, release and steer out. You can drag sideways on the pedal with one thumb. Holding the brake or missing the block can cost you the lead.
+- **Feint** by showing one line before switching to the other. The blue van can attack or block too. Watch its approach to find a way past.
 
 Catch-up helps the trailing van close a gap of more than 2 metres. The help fades as you draw level and switches off for the final 150 metres.
 
@@ -32,7 +35,7 @@ Catch-up helps the trailing van close a gap of more than 2 metres. The help fade
 - Open **Settings** on the title screen to mute or restore the sound effects. **Reduce motion** cuts camera shake, switches off speed streaks and thins the tyre smoke. All six sound effects were made with ChatGPT Sound and are embedded in the game.
 - **Solo personal bests.** Auto and Manual use the same scoring formula. Full runs compete for the highest score and the fastest time with 100% cargo. The game keeps the better result for each from earlier runs in this browser. VS races, tutorials and failed deliveries leave these records unchanged.
 
-## Web release VS 02
+## Web release VS 03
 
 GitHub Pages serves the complete game directly from this repository. The HTML includes the WebGL 2 renderer, van, course, fonts and controls. No sign-in is needed. Personal bests are stored locally for this site and browser.
 
